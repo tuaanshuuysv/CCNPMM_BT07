@@ -1,0 +1,8 @@
+node_modules/
+.venv-docx/
+.env
+.DS_Store
+cookies.txt
+dist/
+**/dist/
+backend/uploads/

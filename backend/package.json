@@ -1,0 +1,55 @@
+{
+  "name": "UTE_SHOP",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsx watch server.ts",
+    "test": "node --import tsx --test tests/**/*.test.ts",
+    "ngrok:sync": "python3 ./ngrok_sync_env.py ./.env",
+    "ngrok:start-sync": "bash ./ngrok_start_and_sync.sh 3000 ./.env"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Coffat/BaiTap2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Coffat/BaiTap2/issues"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.21.2",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^8.5.1",
+    "express-validator": "^7.3.2",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.15.0",
+    "multer": "^2.1.1",
+    "nodemailer": "^8.0.7",
+    "redis": "^5.12.1",
+    "vnpay": "^2.4.0"
+  },
+  "homepage": "https://github.com/Coffat/BaiTap2#readme",
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cookie-parser": "^1.4.10",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/multer": "^2.1.0",
+    "@types/node": "^25.9.1",
+    "@types/nodemailer": "^8.0.0",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3"
+  }
+}
